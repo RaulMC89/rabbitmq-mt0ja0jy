@@ -1,6 +1,7 @@
 services:
 - type: web
   name: rabbitmq
+  region: ohio
   env: docker
   envVars:
   - key: RABBITMQ_ERLANG_COOKIE
